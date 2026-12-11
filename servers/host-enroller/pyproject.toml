@@ -5,7 +5,7 @@ description = "Enroll Proxmox VMs with step-ca automatically: a VM proves itself
 readme = "README.md"
 license = "Apache-2.0"
 requires-python = ">=3.12"
-dependencies = ["httpx>=0.28", "cryptography>=43", "starlette>=0.48", "uvicorn>=0.31"]
+dependencies = ["httpx>=0.28", "cryptography>=43", "starlette>=0.48", "uvicorn>=0.56.0"]
 
 [project.scripts]
 vigil-host-enroller = "vigil_host_enroller.app:main"
